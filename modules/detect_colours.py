@@ -55,7 +55,6 @@ class DetectBlue:
         mask = cv2.inRange(hsv, (lower_blue, 150, 70), (upper_blue, 255, 255))
 
         # Shows the detected colour from the mask
-        # res = cv2.bitwise_and(img, img, mask=mask)
 
         # ============
         # ↑ BOOTCAMPERS MODIFY ABOVE THIS COMMENT ↑
